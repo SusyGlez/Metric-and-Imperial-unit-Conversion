@@ -17,12 +17,9 @@ button.addEventListener("click", function () {
 });
 
 function renderSentence() {
-  let lengthSentence = `<p>${addedNumber} meters = ${(addedNumber * meterToFeet).toFixed(2)} feet | ${addedNumber} feet = ${(addedNumber * feetToMeter).toFixed(2)} meters</p>`;
-  lengthBox.innerHTML = lengthSentence;
+  lengthBox.textContent = `${addedNumber} meters = ${(addedNumber * meterToFeet).toFixed(2)} feet | ${addedNumber} feet = ${(addedNumber * feetToMeter).toFixed(2)} meters`;
 
-  let volumeSentence = `<p>${addedNumber} liters = ${(addedNumber * litersToGallon).toFixed(2)} gallons | ${addedNumber} gallons = ${(addedNumber * gallonsToLiters).toFixed(2)} liters</p>`;
-  volumeBox.innerHTML = volumeSentence;
+  volumeBox.textContent = `${addedNumber} liters = ${(addedNumber * litersToGallon).toFixed(2)} gallons | ${addedNumber} gallons = ${(addedNumber * gallonsToLiters).toFixed(2)} liters`;
 
-  let massSentence = `<p>${addedNumber} kilograms = ${(addedNumber * kiloToPound).toFixed(2)} pounds | ${addedNumber} pounds = ${(addedNumber * poundToKilo).toFixed(2)} kilograms</p>`;
-  massBox.innerHTML = massSentence;
+  massBox.textContent = `${addedNumber} kilograms = ${(addedNumber * kiloToPound).toFixed(2)} pounds | ${addedNumber} pounds = ${(addedNumber * poundToKilo).toFixed(2)} kilograms`;
 }
